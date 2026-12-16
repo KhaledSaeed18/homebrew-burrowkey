@@ -1,8 +1,8 @@
 class Bur < Formula
   desc "Local, encrypted vault for a developer's secrets"
   homepage "https://github.com/KhaledSaeed18/burrowkey"
-  url "https://github.com/KhaledSaeed18/burrowkey/releases/download/v0.2.0/bur-v0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "8186ab6c842d9ae318bc284d709ebeab324dacf2f98747c411ddd879a45ca797"
+  url "https://github.com/KhaledSaeed18/burrowkey/releases/download/v0.3.0/bur-v0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "72d9116d7735da2374884eebcbb04f93673dba1d17494bdb4cf030711adf1b10"
   license "Apache-2.0"
 
   depends_on arch: :arm64
